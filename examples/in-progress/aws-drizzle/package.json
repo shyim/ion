@@ -4,7 +4,7 @@
   "dependencies": {
     "@aws-sdk/client-rds-data": "^3.549.0",
     "@types/aws-lambda": "^8.10.137",
-    "drizzle-orm": "^0.30.7",
+    "drizzle-orm": "^0.45.4",
     "sst": "^3.0.4"
   },
   "devDependencies": {
