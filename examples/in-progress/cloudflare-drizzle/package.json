@@ -2,7 +2,7 @@
   "name": "base-ts",
   "version": "0.0.0",
   "dependencies": {
-    "drizzle-orm": "^0.30.8",
+    "drizzle-orm": "^0.45.4",
     "sst": "^3.0.4"
   },
   "devDependencies": {
