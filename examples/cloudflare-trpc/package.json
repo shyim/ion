@@ -13,7 +13,7 @@
     "@trpc/client": "^11.0.0-rc.359",
     "@trpc/server": "^11.0.0-rc.359",
     "sst": "latest",
-    "zod": "^3.23.5"
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^4.20240405.0"
